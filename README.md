@@ -1,14 +1,9 @@
 # Grand Riviera Princess Explorer
 
-## Publish with GitHub Pages
-1. Create a **public** repository named `grand-riviera-explorer`.
-2. Upload the contents of this folder to the repository root (not the ZIP file itself).
-3. Open **Settings → Pages**.
-4. Under Build and deployment, select **Deploy from a branch**.
-5. Choose branch **main** and folder **/(root)**, then Save.
-6. Your site will appear at `https://YOUR-USERNAME.github.io/grand-riviera-explorer/`.
+Published with GitHub Pages. Upload the contents of this folder to the repository root.
 
-## Install on Android
-Open the HTTPS address in Chrome, allow location access, then Chrome menu (⋮) → Install app or Add to Home screen.
+## Map GPS calibration
+GPS coordinates cannot be drawn onto a picture map until it is calibrated. On site, start GPS, stand at a recognizable location, tap **Calibrate map**, then tap the corresponding point on the map. Repeat at three well-spaced places that form a triangle. The app then displays a blue YOU marker.
 
-Edits are stored in this browser/device. Export backups regularly; this is not cloud sync. GPS alerts require GPS coordinates saved for each location. Starter marker positions are approximate and should be corrected as you visit.
+## Data
+Location edits and calibration points are saved in browser local storage on this device. Export backups regularly.
