@@ -1,6 +1,12 @@
-# Grand Riviera Princess Explorer – GPS map position, clusters and zoom (v2.2)
+# Grand Riviera Princess Explorer – GPS map position, clusters and zoom (v2.3)
 
 Upload all seven files in this folder to the root of the existing GitHub Pages repository, replacing files with the same names, then commit. The website address stays the same.
+
+## GPS position fix (v2.3)
+- The YOU character can now appear with two well-spaced GPS-tagged locations instead of requiring three.
+- Three or more non-collinear reference locations use the more accurate multi-point map fit.
+- If three or more references are nearly in a straight line, the app falls back to a two-point alignment rather than failing.
+- GPS status reports the number of references used and the alignment method, or explains what is missing.
 
 ## What's new
 - **Live YOU character:** when GPS is active, the app estimates your position on the resort map using saved locations that have both GPS coordinates and correctly placed map pins.
@@ -12,7 +18,7 @@ Upload all seven files in this folder to the root of the existing GitHub Pages r
 
 ## Important accuracy notes
 - The YOU marker is an estimate based on the GPS quality of the current phone and the accuracy of the saved reference pins. If the reference locations are poorly positioned or too close together, the app will explain why it cannot plot the marker.
-- For best results, save GPS coordinates at three or more recognizable locations spread across the resort, and place each corresponding map pin exactly on the printed map location. More good reference points improve the fit.
+- For best results, save GPS coordinates at three or more recognizable locations spread across the resort, and place each corresponding map pin exactly on the printed map location. Two points use a simpler scale-and-rotation alignment; three or more non-collinear points use a multi-point map fit. If three points line up, the app automatically falls back to the two-point method.
 - The app's current storage is local to each browser/device. A different guest needs the same location dataset and pin positions (for example, through an exported/imported backup or a future shared-data backend) to benefit from the same references. GPS itself does not require manual calibration per guest once that shared data is available.
 
 ## Updating
