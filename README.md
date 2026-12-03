@@ -1,9 +1,18 @@
-# Grand Riviera Princess Explorer
+# Grand Riviera Princess Explorer – draggable pins and GPS destinations
 
-Published with GitHub Pages. Upload the contents of this folder to the repository root.
+Upload every file in this folder to the root of the existing GitHub Pages repository, replacing files with the same names, then commit.
 
-## Map GPS calibration
-GPS coordinates cannot be drawn onto a picture map until it is calibrated. On site, start GPS, stand at a recognizable location, tap **Calibrate map**, then tap the corresponding point on the map. Repeat at three well-spaced places that form a triangle. The app then displays a blue YOU marker.
+The existing site URL stays the same. The app keeps the same localStorage key and location data format, so existing saved locations and edits in the same browser are preserved. Export a backup before updates as a precaution.
 
-## Data
-Location edits and calibration points are saved in browser local storage on this device. Export backups regularly.
+## New features
+- Press and drag a map marker to reposition it. The visual pin position saves automatically.
+- Each location's latitude/longitude is independent from its visual map position.
+- Start GPS and select a location with coordinates to see live distance and compass direction, plus a walking-directions link.
+- When GPS is active, adding a location pre-fills the current coordinates; the Edit screen also has a button to capture the current GPS fix.
+- No three-point calibration is required for distance/direction/arrival alerts.
+
+Note: displaying a live YOU dot directly on the resort drawing still requires a georeferenced map or a map-to-GPS alignment. GPS coordinates alone can calculate distance and direction to destinations, but cannot infer where a point belongs on an unreferenced image.
+
+
+## Map marker safety
+The map opens in Browse mode. Dragging a pin is disabled by default. Turn on 'Edit map pins' to reposition markers; turn it off to browse normally.
