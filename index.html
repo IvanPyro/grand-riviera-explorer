@@ -77,7 +77,7 @@ small.note{display:block;color:var(--muted);font-size:11px;line-height:1.5}
 <div id="arrival"><div class="arrivalbox"><div style="font-size:26px">📍</div><h2 style="margin:5px 0" id="arrivalName">You've arrived nearby</h2><p id="arrivalText">Is this information correct?</p><div class="row"><button class="btn primary" id="arrivalYes">✓ Yes, correct</button><button class="btn" id="arrivalEdit">✏️ Edit</button><button class="btn" id="arrivalLater">Later</button></div></div></div>
 <div id="toast"></div>
 <script>
-const ORIGINAL_MAP='resort-map.jpg';
+const ORIGINAL_MAP='./resort-map.jpg';
 const STARTER=[
 ['Disco Areito','bar','🎵',148,172,'Entertainment','Disco / Areito bar listed in the printed map legend.'],
 ['Bar Plaza','bar','🍹',285,183,'Central plaza','Bar Plaza.'],
@@ -155,6 +155,6 @@ $('resetLocations').onclick=()=>{if(confirm('Reset the directory to its original
 $('exportBtn').onclick=()=>{const blob=new Blob([JSON.stringify({app:'Grand Riviera Explorer',version:1,locations,mapSrc,defaultRadius},null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='Grand_Riviera_Explorer_Backup.json';a.click();URL.revokeObjectURL(a.href);};
 $('importBtn').onclick=()=>$('backupInput').click();$('backupInput').onchange=e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{const v=JSON.parse(r.result);if(!Array.isArray(v.locations))throw Error();locations=v.locations;if(v.mapSrc)mapSrc=v.mapSrc;defaultRadius=v.defaultRadius||35;$('mapImage').src=mapSrc;persist();draw();toast('Backup restored.');}catch(err){toast('Could not read that backup file.');}};r.readAsText(f);};
 load();draw();
-if('serviceWorker' in navigator && location.protocol.startsWith('http')){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));});`;const blob=new Blob([sw],{type:'text/javascript'});navigator.serviceWorker.register(URL.createObjectURL(blob)).catch(()=>{});}
+if('serviceWorker' in navigator && location.protocol.startsWith('http')){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));}
 </script>
 </body></html>
